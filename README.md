@@ -5,7 +5,7 @@ A clean, zero-dependency Tetris game built with vanilla HTML/CSS/JS, served by n
 ## Play locally
 
 ```bash
-docker run -p 8080:80 benjaminnigjeh/tetris
+docker run -p 8080:80 benjaminnourinigjeh/tetris
 ```
 
 Then open http://localhost:8080
